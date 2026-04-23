@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Campus API</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+        }
+        h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .endpoint {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid #4ade80;
+        }
+        code {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            background: #4ade80;
+            color: #1e293b;
+            border-radius: 12px;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        a { color: #d1fae5; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏛️ Smart Campus API</h1>
+        <p><strong>University of Westminster - Client-Server Architectures</strong></p>
+        <p>WAR-based Java web application deployable to Apache Tomcat or GlassFish.</p>
+
+        <hr style="border: 1px solid rgba(255,255,255,0.3); margin: 30px 0;">
+
+        <h2>📡 Base URL Pattern</h2>
+        <p><code>http://localhost:8080/smart-campus-api/api/v1</code></p>
+
+        <h2>📡 Available Endpoints</h2>
+
+        <div class="endpoint"><span class="badge">GET</span><code>/api/v1</code><br><small>API discovery and navigation</small></div>
+        <div class="endpoint"><span class="badge">GET</span><code>/api/v1/rooms</code><br><small>Retrieve all campus rooms</small></div>
+        <div class="endpoint"><span class="badge">POST</span><code>/api/v1/rooms</code><br><small>Create a new room</small></div>
+        <div class="endpoint"><span class="badge">GET</span><code>/api/v1/rooms/{roomId}</code><br><small>Get one room</small></div>
+        <div class="endpoint"><span class="badge">DELETE</span><code>/api/v1/rooms/{roomId}</code><br><small>Delete one room</small></div>
+        <div class="endpoint"><span class="badge">GET</span><code>/api/v1/sensors?type={category}</code><br><small>Retrieve sensors with optional filtering</small></div>
+        <div class="endpoint"><span class="badge">POST</span><code>/api/v1/sensors</code><br><small>Register a sensor</small></div>
+        <div class="endpoint"><span class="badge">GET</span><code>/api/v1/sensors/{sensorId}/readings</code><br><small>Get sensor readings</small></div>
+        <div class="endpoint"><span class="badge">POST</span><code>/api/v1/sensors/{sensorId}/readings</code><br><small>Add a sensor reading</small></div>
+
+        <hr style="border: 1px solid rgba(255,255,255,0.3); margin: 30px 0;">
+
+        <h3>🚀 Quick Start</h3>
+        <p>After deployment, test the discovery endpoint in your browser or Postman:</p>
+        <code>http://localhost:8080/smart-campus-api/api/v1</code>
+
+        <p style="margin-top: 30px; font-size: 0.9em; opacity: 0.9;">
+            <strong>Technology Stack:</strong> Java 11, JAX-RS (Jersey), WAR packaging, Tomcat/GlassFish
+        </p>
+    </div>
+</body>
+</html>
